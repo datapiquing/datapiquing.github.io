@@ -588,6 +588,39 @@
   "taken": "2026-11-02T14:42:13",
   "w": 1600
  },
+ "20261107-085305-DSCF1701": {
+  "added": "2026-12-20",
+  "alt": "Equus Altus (High Horse) in the Trinity Centre, Leeds",
+  "caption": "Equus Altus (High Horse) in the Trinity Centre, Leeds",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 5,
+  "file": "DSCF1701.jpg",
+  "focal": 23,
+  "genres": [
+   "architecture",
+   "urban"
+  ],
+  "h": 1371,
+  "id": "20261107-085305-DSCF1701",
+  "iso": 125,
+  "keywords": [
+   "b&w",
+   "horse",
+   "leeds",
+   "sculpture"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": null,
+  "shutter": "1/450",
+  "slug": null,
+  "taken": "2026-11-07T08:53:05",
+  "w": 1600
+ },
  "20261112-084127-DSCF1804": {
   "added": "2026-11-14",
   "alt": "Moonwalking ...",
@@ -695,6 +728,7 @@
   "id": "20261112-112024-DSCF2312",
   "iso": 500,
   "keywords": [
+   "fashion",
    "leeds",
    "shadows"
   ],
@@ -725,6 +759,7 @@
   "id": "20261112-112148-DSCF2331",
   "iso": 640,
   "keywords": [
+   "fashion",
    "leeds",
    "shadows"
   ],
@@ -737,5 +772,222 @@
   "slug": "street-photography-leeds",
   "taken": "2026-11-12T11:21:48",
   "w": 1248
+ },
+ "20261121-110445-DSCF2690": {
+  "added": "2026-12-20",
+  "alt": "Somewhere under the rainbow ...",
+  "caption": "Somewhere under the rainbow ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 10,
+  "file": "DSCF2690.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 907,
+  "id": "20261121-110445-DSCF2690",
+  "iso": 12800,
+  "keywords": [
+   "cyclist",
+   "leeds",
+   "workmen"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/105",
+  "slug": "street-photography-leeds",
+  "taken": "2026-11-21T11:04:45",
+  "w": 1600
+ },
+ "20261218-094423-DSCF3085": {
+  "added": "2026-12-20",
+  "alt": "Cyclists dismount ...",
+  "caption": "Cyclists dismount ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 4.5,
+  "file": "DSCF3085.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-094423-DSCF3085",
+  "iso": 1600,
+  "keywords": [
+   "cyclist",
+   "fashion",
+   "leeds"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/250",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T09:44:23",
+  "w": 1365
+ },
+ "20261218-100610-DSCF3263": {
+  "added": "2026-12-20",
+  "alt": "A warm welcome, an expensive goodbye ...",
+  "caption": "A warm welcome, an expensive goodbye ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 4,
+  "file": "DSCF3263.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-100610-DSCF3263",
+  "iso": 2000,
+  "keywords": [
+   "fashion",
+   "leeds",
+   "reflection"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/250",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T10:06:10",
+  "w": 1600
+ },
+ "20261218-100611-DSCF3265": {
+  "added": "2026-12-20",
+  "alt": "The scent of good fortune ...",
+  "caption": "The scent of good fortune ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 4,
+  "file": "DSCF3265.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-100611-DSCF3265",
+  "iso": 1600,
+  "keywords": [
+   "fashion",
+   "leeds",
+   "reflection"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/250",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T10:06:11",
+  "w": 1600
+ },
+ "20261218-103308-DSCF3439": {
+  "added": "2026-12-20",
+  "alt": "Dressed to kill ...",
+  "caption": "Dressed to kill ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 2.8,
+  "file": "DSCF3439.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-103308-DSCF3439",
+  "iso": 125,
+  "keywords": [
+   "fashion",
+   "leeds",
+   "shadows"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/1400",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T10:33:08",
+  "w": 1600
+ },
+ "20261218-105245-DSCF3674": {
+  "added": "2026-12-20",
+  "alt": "Thinking inside the box ...",
+  "caption": "Thinking inside the box ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 4.5,
+  "file": "DSCF3674.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1067,
+  "id": "20261218-105245-DSCF3674",
+  "iso": 125,
+  "keywords": [
+   "architecture",
+   "leeds",
+   "silhouette"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/450",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T10:52:45",
+  "w": 1600
+ },
+ "20261218-134158-DSCF3909": {
+  "added": "2026-12-20",
+  "alt": "Got to be 5 stars ?",
+  "caption": "Got to be 5 stars ?",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 5.6,
+  "file": "DSCF3909.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-134158-DSCF3909",
+  "iso": 800,
+  "keywords": [
+   "fashion",
+   "leeds",
+   "red"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/250",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T13:41:58",
+  "w": 1600
  }
 }

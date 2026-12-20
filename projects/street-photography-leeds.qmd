@@ -2,7 +2,7 @@
 title: "Street Photography: Leeds"
 description: "Candid street photography in Leeds, Yorkshire: everyday moments, hard light and long shadows, chance juxtapositions and the characters of the city centre."
 image: ../photos/thumb/20260905-122917-DSCF0741.webp
-date: 2026-11-12
+date: 2026-12-18
 ---
 
 Candid street photography in Leeds, West Yorkshire. One of these won a [photo competition](../blog/posts/2026-11-13-quality-street-i-won-a-photo-competition/index.qmd).
