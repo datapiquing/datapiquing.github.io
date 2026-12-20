@@ -711,6 +711,37 @@
   "taken": "2026-11-12T08:46:15",
   "w": 1600
  },
+ "20261112-090202-DSCF2200": {
+  "added": "2026-12-20",
+  "alt": "Head hunted ...",
+  "caption": "Head hunted ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 8,
+  "file": "DSCF2200.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261112-090202-DSCF2200",
+  "iso": 250,
+  "keywords": [
+   "leeds",
+   "shadows",
+   "workmen"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/250",
+  "slug": "street-photography-leeds",
+  "taken": "2026-11-12T09:02:02",
+  "w": 1600
+ },
  "20261112-112024-DSCF2312": {
   "added": "2026-11-14",
   "alt": "Phone extensions ...",
@@ -772,6 +803,66 @@
   "slug": "street-photography-leeds",
   "taken": "2026-11-12T11:21:48",
   "w": 1248
+ },
+ "20261121-081136-DSCF2471": {
+  "added": "2026-12-20",
+  "alt": "Bronze Age ...",
+  "caption": "Bronze Age ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 8,
+  "file": "DSCF2471.jpg",
+  "focal": 23,
+  "genres": [
+   "architecture",
+   "urban"
+  ],
+  "h": 1067,
+  "id": "20261121-081136-DSCF2471",
+  "iso": 1000,
+  "keywords": [
+   "leeds"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": null,
+  "shutter": "1/250",
+  "slug": null,
+  "taken": "2026-11-21T08:11:36",
+  "w": 1600
+ },
+ "20261121-084559-DSCF2503": {
+  "added": "2026-12-20",
+  "alt": "On Aire ...",
+  "caption": "On Aire ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 14,
+  "file": "DSCF2503.jpg",
+  "focal": 23,
+  "genres": [
+   "architecture"
+  ],
+  "h": 1041,
+  "id": "20261121-084559-DSCF2503",
+  "iso": 640,
+  "keywords": [
+   "leeds",
+   "urban"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": null,
+  "shutter": "1/250",
+  "slug": null,
+  "taken": "2026-11-21T08:45:59",
+  "w": 1600
  },
  "20261121-110445-DSCF2690": {
   "added": "2026-12-20",
@@ -928,6 +1019,69 @@
   "taken": "2026-12-18T10:33:08",
   "w": 1600
  },
+ "20261218-104137-DSCF3609": {
+  "added": "2026-12-20",
+  "alt": "Equus Altus (High Horse) in the Trinity Centre, Leeds",
+  "caption": "Equus Altus (High Horse) in the Trinity Centre, Leeds",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 2.8,
+  "file": "DSCF3609.jpg",
+  "focal": 23,
+  "genres": [
+   "architecture",
+   "urban"
+  ],
+  "h": 1600,
+  "id": "20261218-104137-DSCF3609",
+  "iso": 125,
+  "keywords": [
+   "horse",
+   "leeds",
+   "sculpture"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": null,
+  "shutter": "1/1800",
+  "slug": null,
+  "taken": "2026-12-18T10:41:37",
+  "w": 1600
+ },
+ "20261218-104918-DSCF3642": {
+  "added": "2026-12-20",
+  "alt": "Inspired ...",
+  "caption": "Inspired ...",
+  "city": null,
+  "country": null,
+  "ext_desc": null,
+  "f": 4.5,
+  "file": "DSCF3642.jpg",
+  "focal": 23,
+  "genres": [
+   "street"
+  ],
+  "h": 1600,
+  "id": "20261218-104918-DSCF3642",
+  "iso": 125,
+  "keywords": [
+   "architecture",
+   "leeds",
+   "silhouette"
+  ],
+  "label": "Green",
+  "lens": null,
+  "make": "FUJIFILM",
+  "model": "X100VI",
+  "project": "Street Photography: Leeds",
+  "shutter": "1/450",
+  "slug": "street-photography-leeds",
+  "taken": "2026-12-18T10:49:18",
+  "w": 1600
+ },
  "20261218-105245-DSCF3674": {
   "added": "2026-12-20",
   "alt": "Thinking inside the box ...",
@@ -988,6 +1142,6 @@
   "shutter": "1/250",
   "slug": "street-photography-leeds",
   "taken": "2026-12-18T13:41:58",
-  "w": 1600
+  "w": 1170
  }
 }
